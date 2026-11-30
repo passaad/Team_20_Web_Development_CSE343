@@ -1,0 +1,23 @@
+{
+  "name": "event-ticketing-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API for the event ticketing platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed.js",
+    "demo:concurrency": "node scripts/concurrency-demo.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.5",
+    "qrcode": "^1.5.4",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
