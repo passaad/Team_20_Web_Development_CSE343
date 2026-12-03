@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/organizer-portal/assets/:path*", "destination": "/assets/:path*" },
+    { "source": "/organizer-portal/", "destination": "/index.html" },
+    { "source": "/organizer-portal", "destination": "/index.html" },
+    { "source": "/organizer-portal/:path*", "destination": "/index.html" }
+  ]
+}
